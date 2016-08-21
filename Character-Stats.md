@@ -1,6 +1,6 @@
 Here is a list of the stats of a character and what they will do.
 
-Strength, defined by integer named: str/n
+Strength, defined by integer named: str\n
 public int dex = 8;
 public int con = 8;
 public int intel = 8;
