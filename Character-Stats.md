@@ -1,9 +1,9 @@
 Here is a list of the stats of a character and what they will do.
 
-Strength, defined by integer named 'str' initially set to 8
-Dexterity, defined by integer named 'dex' initially set to 8
-Constitution, defined by integer named 'con' initially set to 8
-Intelligence, defined by integer named 'intel' initially set to 8
+Strength, defined by integer named 'str' initially set to 8  
+Dexterity, defined by integer named 'dex' initially set to 8  
+Constitution, defined by integer named 'con' initially set to 8  
+Intelligence, defined by integer named 'intel' initially set to 8  
 public int wis = 8;
 public int cha = 8;
 public int luck = 8;
