@@ -23,3 +23,54 @@ Here is a list of the stats of a character and what they will do.
 # **Status Stats**
 * A boolean to check if the character is alive, default set to true.  
 * A boolean to check if the character is a mage, default set to false.  
+
+# **Current Code**
+This is what the current code looks like  
+  
+
+    namespace Sleepless_Dreams
+    {
+        public class Character
+        {
+            //fixed stats imported elsewhere
+            public int str = 8;
+            public int dex = 8;
+            public int con = 8;
+            public int intel = 8;
+            public int wis = 8;
+            public int cha = 8;
+            public int luck = 8;
+            public int level = 1;
+            public bool isAlive = true;
+            public bool isMage = false;
+
+            //below here starts at 0, [calculated later]
+            public int matk = 0;
+            public int mdef = 0;
+            public int patk = 0;
+            public int pdef = 0;
+            public int cHP = 1;
+            public int cmHP = 1;
+            public int cMP = 0;
+            public int cmMP = 0;
+
+            public int DamageCalc(int dmg)
+            {
+                this.cHP -= dmg;
+                if (this.cHP <= 0)
+                {
+                    this.cHP = 0;
+                    this.isAlive = false;
+                }
+
+                return this.cHP;
+            }
+        
+            public int patkCalc() //Physcial Attack
+            {
+                this.patk = this.str + (this.dex / 2);
+
+                return this.patk;
+            }
+        }
+    }
